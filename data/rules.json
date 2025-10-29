@@ -1,0 +1,146 @@
+{
+  "rules": [
+    {
+      "zone": "South China Sea - Paracel & Spratly Islands",
+      "polygon": [
+        [109.0, 10.0],
+        [109.0, 20.0],
+        [118.0, 20.0],
+        [118.0, 10.0],
+        [109.0, 10.0]
+      ],
+      "ship_types": {
+        "70": "General Cargo",
+        "71": "Container Ship",
+        "79": "Other Cargo",
+        "80": "Tanker - General",
+        "81": "Tanker - Hazardous Category A",
+        "82": "Tanker - Hazardous Category Y",
+        "83": "Tanker - Hazardous Category Z",
+        "84": "Tanker - Other Substances (OS)",
+        "85": "Tanker - Reserved",
+        "86": "Tanker - Reserved",
+        "87": "Tanker - Reserved",
+        "88": "Tanker - Reserved",
+        "89": "Tanker - Not specified",
+        "30": "Fishing"
+      }
+    },
+    {
+      "zone": "Singapore Strait / Batam Anchorage",
+      "polygon": [
+        [103.50, 1.00],
+        [103.50, 1.50],
+        [104.50, 1.50],
+        [104.50, 1.00],
+        [103.50, 1.00]
+      ],
+      "ship_types": {
+        "70": "General Cargo",
+        "71": "Container Ship",
+        "79": "Other Cargo",
+        "80": "Tanker - General (STS ops)",
+        "81": "Tanker - Hazardous Category A (STS ops)",
+        "82": "Tanker - Hazardous Category Y (STS ops)",
+        "83": "Oil Tanker",
+        "84": "Chemical Tanker",
+        "85": "Gas Tanker",
+        "86": "Tanker - Reserved (STS ops)",
+        "87": "Tanker - Reserved (STS ops)",
+        "88": "Tanker - Reserved (STS ops)",
+        "89": "Tanker - Not specified (STS ops)",
+        "60": "Passenger - General",
+        "61": "Passenger - Hazardous Category A",
+        "62": "Passenger - Hazardous Category B",
+        "63": "Passenger - Hazardous Category C",
+        "64": "Passenger - Hazardous Category D",
+        "65": "Passenger - Reserved",
+        "66": "Passenger - Reserved",
+        "67": "Passenger - Reserved",
+        "68": "Passenger - Reserved",
+        "69": "Passenger - Not specified"
+      }
+    },
+    {
+      "zone": "Hong Kong - Pearl River Delta",
+      "polygon": [
+        [113.70, 21.80],
+        [113.70, 23.00],
+        [114.70, 23.00],
+        [114.70, 21.80],
+        [113.70, 21.80]
+      ],
+      "ship_types": {
+        "70": "General Cargo",
+        "71": "Container Ship",
+        "79": "Other Cargo",
+        "31": "Towing",
+        "32": "Towing (Large)"
+      }
+    },
+    {
+      "zone": "Fujairah Anchorage (UAE)",
+      "polygon": [
+        [56.20, 24.90],
+        [56.20, 25.40],
+        [56.70, 25.40],
+        [56.70, 24.90],
+        [56.20, 24.90]
+      ],
+      "ship_types": {
+        "70": "General Cargo",
+        "83": "Oil Tanker",
+        "84": "Chemical Tanker",
+        "85": "Gas Tanker",
+        "31": "Towing"
+      }
+    },
+    {
+      "zone": "Strait of Hormuz",
+      "polygon": [
+        [56.0, 25.20],
+        [56.0, 26.20],
+        [57.0, 26.20],
+        [57.0, 25.20],
+        [56.0, 25.20]
+      ],
+      "ship_types": {
+        "81": "Tanker - Hazardous Category A",
+        "83": "Oil Tanker",
+        "85": "Gas Tanker",
+        "32": "Towing (Large)"
+      }
+    }
+  ],
+  "ais_reference": {
+    "30": "Fishing",
+    "31": "Towing",
+    "32": "Towing (Large)",
+    "60": "Passenger - General",
+    "61": "Passenger - Hazardous Category A",
+    "62": "Passenger - Hazardous Category B",
+    "63": "Passenger - Hazardous Category C",
+    "64": "Passenger - Hazardous Category D",
+    "65": "Passenger - Reserved",
+    "66": "Passenger - Reserved",
+    "67": "Passenger - Reserved",
+    "68": "Passenger - Reserved",
+    "69": "Passenger - Not specified",
+    "70": "Cargo - General",
+    "71": "Cargo - Hazardous Category A",
+    "72": "Cargo - Hazardous Category B",
+    "73": "Cargo - Hazardous Category C",
+    "74": "Cargo - Hazardous Category D",
+    "79": "Cargo - Not specified",
+    "80": "Tanker - General",
+    "81": "Tanker - Hazardous Category A",
+    "82": "Tanker - Hazardous Category Y",
+    "83": "Tanker - Hazardous Category Z",
+    "84": "Tanker - Other Substances (OS)",
+    "85": "Tanker - Reserved",
+    "86": "Tanker - Reserved",
+    "87": "Tanker - Reserved",
+    "88": "Tanker - Reserved",
+    "89": "Tanker - Not specified"
+  }
+}
